@@ -3,5 +3,5 @@
     "target": "ES2022", "module": "ESNext", "moduleResolution": "bundler",
     "strict": true, "noEmit": true, "skipLibCheck": false, "lib": ["ES2022", "DOM"]
   },
-  "include": ["examples/*.ts", "index.d.ts"]
+  "include": ["index.d.ts"]
 }
