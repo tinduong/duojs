@@ -1,0 +1,30 @@
+{
+  "name": "duojs",
+  "version": "0.1.0",
+  "description": "Duo.js: a simple MVVM framework for the web. Convention over configuration, plain-class ViewModels, fine-grained reactivity, router and validation. No hooks, no virtual DOM, no build step.",
+  "keywords": ["duojs", "duo.js", "mvvm", "framework", "ui", "reactive", "router", "validation", "caliburn", "wpf", "no-build", "typescript"],
+  "author": "Tin Duong",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./min": "./dist/duo.min.js"
+  },
+  "files": ["index.js", "index.d.ts", "duo.js", "router.js", "reactive.js", "validation.js", "dist", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/tinduong/duojs.git" },
+  "bugs": { "url": "https://github.com/tinduong/duojs/issues" },
+  "homepage": "https://github.com/tinduong/duojs#readme",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "esbuild index.js --bundle --minify --format=esm --sourcemap --outfile=dist/duo.min.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
